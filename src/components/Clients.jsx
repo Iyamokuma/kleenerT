@@ -1,7 +1,7 @@
 import Icon from './Icon';
 import Reveal from './Reveal';
 import SectionHead from './SectionHead';
-import { reviews } from '../data/content';
+import { partners, reviews } from '../data/content';
 
 export default function Clients() {
   return (
@@ -10,6 +10,17 @@ export default function Clients() {
         <SectionHead kicker="Client experience" title="Trusted by businesses across industries" center>
           Many of our client relationships have lasted more than a year — our strongest indicator of commitment to service.
         </SectionHead>
+
+        <div className="partners">
+          <h3 className="partners-title" id="partners-title">Our partners</h3>
+          <Reveal as="ul" className="partner-list" aria-labelledby="partners-title">
+            {partners.map(({ name, logo, width, height }) => (
+              <li className="partner" key={name} title={name}>
+                <img src={logo} alt={name} width={width} height={height} loading="lazy" decoding="async" />
+              </li>
+            ))}
+          </Reveal>
+        </div>
 
         <div className="reviews">
           {reviews.map(({ quote, name, meta }, i) => (

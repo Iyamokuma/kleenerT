@@ -410,6 +410,21 @@ button, input, select, textarea { font: inherit; color: inherit; }
 /* ==========================================================================
    Clients & reviews
    ========================================================================== */
+.partners { margin: 0 0 44px; }
+.partners-title {
+  display: flex; align-items: center; gap: 16px; margin: 0 0 18px;
+  font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft);
+}
+.partners-title::before, .partners-title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.partner-list { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.partner {
+  height: 116px; padding: 14px 16px; border-radius: var(--radius); background: var(--white); border: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: center;
+  transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
+}
+.partner:hover { border-color: var(--sky-400); box-shadow: var(--shadow-sm); transform: translateY(-2px); }
+.partner img { width: auto; height: auto; max-width: 100%; max-height: 80px; object-fit: contain; border-radius: 6px; }
+
 .reviews { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
 .review {
   grid-column: span 2; margin: 0; padding: 26px; border-radius: var(--radius); background: var(--white); border: 1px solid var(--line);
@@ -580,6 +595,7 @@ fieldset.field legend { padding: 0; margin-bottom: 6px; }
   .founder-photo { max-width: 260px; }
   .svc-grid { grid-template-columns: 1fr; }
   .vm, .values-list { grid-template-columns: 1fr; }
+  .partner-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .reviews { grid-template-columns: repeat(2, 1fr); }
   .review, .review:nth-child(4) { grid-column: auto; }
   .review:last-child { grid-column: span 2; }
@@ -640,6 +656,12 @@ fieldset.field legend { padding: 0; margin-bottom: 6px; }
   .why-cards { grid-template-columns: 1fr; gap: 10px; }
   .why-card { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 4px 14px; padding: 16px; }
   .why-card .icon { grid-row: span 2; margin: 2px 0 0; }
+
+  .partners { margin-bottom: 32px; }
+  .partner-list { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
+  .partner-list::-webkit-scrollbar { display: none; }
+  .partner { flex: 0 0 42%; height: 96px; padding: 12px; scroll-snap-align: start; }
+  .partner img { max-height: 68px; }
 
   .reviews { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
   .reviews::-webkit-scrollbar { display: none; }

@@ -194,6 +194,16 @@ export const clients = [
   'Ese Jones Hotel & Apartments', 'Donseal Professional Services', 'ZACE Architecture Limited', 'Groove Platform',
 ];
 
+// Partner logos (public/images/partners). Width/height are the files' pixel sizes, to reserve space while loading.
+export const partners = [
+  { name: 'Ediblesbytemi', logo: '/images/partners/edibles.jpg', width: 520, height: 431 },
+  { name: 'Yoné', logo: '/images/partners/yone.jpg', width: 520, height: 313 },
+  { name: 'Foresight Determinate Structures', logo: '/images/partners/foresight.jpg', width: 520, height: 520 },
+  { name: 'Zace Architecture', logo: '/images/partners/zace.jpg', width: 520, height: 152 },
+  { name: 'Navani Hair Salon', logo: '/images/partners/navani.jpg', width: 520, height: 192 },
+  { name: 'Donseal Professional Services', logo: '/images/partners/donseal.jpg', width: 507, height: 520 },
+];
+
 export const reviews = [
   { quote: 'Very professional, punctual and courteous staff.', name: 'One U', meta: 'Google review' },
   { quote: 'Awesome service. They are always prompt and attentive to details.', name: 'Furniture Mart', meta: 'Google review' },
